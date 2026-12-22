@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portfolio</title>
+  <meta name="description" content="Roblox game developer. Games, trailers and work in progress.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 3l7 7h10l7-7v14L16 30 4 17z' fill='%23f26a1b'/%3E%3Cpath d='M4 17l8 1 4 12zM28 17l-8 1-4 12z' fill='%23fff4e6'/%3E%3Ccircle cx='11' cy='15' r='1.6'/%3E%3Ccircle cx='21' cy='15' r='1.6'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sujay Isarani, Roblox game developer">
+  <meta property="og:description" content="Climb through my games with a fox. Trailers, projects and work in progress.">
+  <meta property="og:url" content="https://sujayisarani.github.io/">
+  <meta property="og:image" content="https://sujayisarani.github.io/media/preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=Marcellus&display=swap">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <canvas id="world" aria-label="3D climb through the portfolio. Scroll, use the arrow keys, or pick a place. List view has everything as a plain page."></canvas>
+
+  <header>
+    <button id="home" class="away"></button>
+    <div class="tools">
+      <button id="btn-night">Night</button>
+      <button id="btn-list">List view</button>
+    </div>
+  </header>
+
+  <div id="intro">
+    <h1 id="name"></h1>
+    <p id="tagline"></p>
+    <p id="hint">Scroll to climb. Click or use the arrow keys to explore.</p>
+  </div>
+
+  <div id="bubble">
+    <p id="say" class="away" role="status"></p>
+    <button id="prompt" hidden><kbd>Space</kbd><span id="prompt-text"></span></button>
+  </div>
+
+  <nav id="rail" aria-label="Places"></nav>
+
+  <section id="card" aria-labelledby="card-title" hidden>
+    <h2 id="card-title"></h2>
+    <p id="card-status"></p>
+    <p id="card-text"></p>
+    <div id="card-actions"></div>
+  </section>
+
+  <aside id="panel" role="dialog" aria-labelledby="panel-title" tabindex="-1" hidden>
+    <button id="panel-close">Close</button>
+    <div id="panel-body"></div>
+  </aside>
+
+  <main id="list" tabindex="-1" hidden>
+    <div class="list-inner">
+      <button id="btn-world">Back to 3D view</button>
+      <div id="list-body"></div>
+    </div>
+  </main>
+
+  <noscript>This portfolio needs JavaScript to run.</noscript>
+  <script src="content.js"></script>
+  <script src="world.js"></script>
+</body>
+</html>
