@@ -3,6 +3,7 @@
 window.PORTFOLIO = {
   name: "Sujay Isarani",
   tagline: "Roblox game developer",
+  intro: "I made Under the Cup, a horror party game with over 7,500 visits. Now I'm building Clean the Vines with a teammate.",
 
   about: [
     "I design and build multiplayer games on Roblox. My first release, Under the Cup, came out in December 2026, and a second game is in development.",

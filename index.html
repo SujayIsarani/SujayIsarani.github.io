@@ -15,23 +15,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=Marcellus&display=swap">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
   <canvas id="world" aria-label="3D climb through the portfolio. Scroll, use the arrow keys, or pick a place. List view has everything as a plain page."></canvas>
 
-  <header>
+  <section id="side" aria-label="About this floor">
     <button id="home" class="away"></button>
-    <div class="tools">
-      <button id="btn-night">Night</button>
-      <button id="btn-list">List view</button>
-    </div>
-  </header>
+    <div id="side-body"></div>
+    <nav id="steps" aria-label="Previous and next floor">
+      <button id="btn-back">Back</button>
+      <button id="btn-next"></button>
+    </nav>
+  </section>
+  <p id="live" class="unseen" role="status"></p>
 
-  <div id="intro">
-    <h1 id="name"></h1>
-    <p id="tagline"></p>
-    <p id="hint">Scroll to climb. Click or use the arrow keys to explore.</p>
+  <div class="tools">
+    <button id="btn-night">Night</button>
+    <button id="btn-list">List view</button>
   </div>
 
   <div id="bubble">
@@ -41,27 +42,15 @@
 
   <nav id="rail" aria-label="Places"></nav>
 
-  <section id="card" aria-labelledby="card-title" hidden>
-    <h2 id="card-title"></h2>
-    <p id="card-status"></p>
-    <p id="card-text"></p>
-    <div id="card-actions"></div>
-  </section>
-
-  <aside id="panel" role="dialog" aria-labelledby="panel-title" tabindex="-1" hidden>
-    <button id="panel-close">Close</button>
-    <div id="panel-body"></div>
-  </aside>
-
   <main id="list" tabindex="-1" hidden>
     <div class="list-inner">
-      <button id="btn-world">Back to 3D view</button>
+      <nav id="list-bar" aria-label="Sections"><button id="btn-world">Back to 3D view</button></nav>
       <div id="list-body"></div>
     </div>
   </main>
 
   <noscript>This portfolio needs JavaScript to run.</noscript>
-  <script src="content.js"></script>
-  <script src="world.js"></script>
+  <script src="content.js?v=2"></script>
+  <script src="world.js?v=2"></script>
 </body>
 </html>
