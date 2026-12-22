@@ -41,7 +41,7 @@ window.PORTFOLIO = {
       title: "Clean the Vines",
       status: "Roblox game, in development",
       description: "A co-op game about restoring an overgrown town. Players cut vines off buildings, sell the cuttings, and spend the earnings on better tools, helpers and a boom lift for high walls. Each district ends with a boss.",
-      facts: ["Team of two: I work across design, development, 3D art and UI","Co-op for up to 4 players, with saved progress"],
+      facts: ["Team of two: I lead the project and do the game design, 3D art and UI, and a teammate writes the code","Co-op for up to 4 players, with saved progress"],
       video: "",
       image: "media/clean-the-vines.jpg",
       link: "",
