@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=Marcellus&display=swap">
-  <link rel="stylesheet" href="site.css?v=5">
+  <link rel="stylesheet" href="site.css?v=6">
 </head>
 <body class="night">
   <canvas id="world" aria-label="3D climb through the portfolio. Scroll, use the arrow keys, or pick a place. List view has everything as a plain page."></canvas>
@@ -31,9 +31,12 @@
   <p id="live" class="unseen" role="status"></p>
 
   <div class="tools">
+    <button id="btn-mute">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="cone" d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path class="wave" d="M15.500 9a4.200 4.200 0 0 1 0 6"/><path class="wave far" d="M18 6.500a8 8 0 0 1 0 11"/><path class="slash" d="M4 4l16 16"/></svg>
+    </button>
     <button id="btn-night">
-      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
-      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <span class="orbit"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></span>
       <span id="night-label">Day</span>
     </button>
     <button id="btn-list">List view</button>
@@ -41,7 +44,7 @@
 
   <div id="bubble">
     <p id="say" class="away" role="status"></p>
-    <button id="prompt" hidden><kbd>Space</kbd><span id="prompt-text"></span></button>
+    <p id="prompt" hidden></p>
   </div>
 
   <div id="stick" aria-hidden="true" hidden><span></span></div>
@@ -57,6 +60,6 @@
 
   <noscript>This portfolio needs JavaScript to run.</noscript>
   <script src="content.js?v=5"></script>
-  <script src="world.js?v=5"></script>
+  <script src="world.js?v=6"></script>
 </body>
 </html>
