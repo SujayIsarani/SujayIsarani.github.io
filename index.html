@@ -15,9 +15,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=Marcellus&display=swap">
-  <link rel="stylesheet" href="site.css?v=3">
+  <link rel="stylesheet" href="site.css?v=4">
 </head>
-<body>
+<body class="night">
   <canvas id="world" aria-label="3D climb through the portfolio. Scroll, use the arrow keys, or pick a place. List view has everything as a plain page."></canvas>
 
   <section id="side" aria-label="About this floor">
@@ -31,7 +31,11 @@
   <p id="live" class="unseen" role="status"></p>
 
   <div class="tools">
-    <button id="btn-night">Night</button>
+    <button id="btn-night">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <span id="night-label">Day</span>
+    </button>
     <button id="btn-list">List view</button>
   </div>
 
@@ -51,6 +55,6 @@
 
   <noscript>This portfolio needs JavaScript to run.</noscript>
   <script src="content.js?v=5"></script>
-  <script src="world.js?v=3"></script>
+  <script src="world.js?v=4"></script>
 </body>
 </html>
